@@ -2,7 +2,7 @@
   "port": 3000,
   "host": "0.0.0.0",
   "devUser": "Dev",
-  "devPassword": "",
+  "devPassword": "bonu.zulaykho1",
   "allowRegistration": true,
   "maxRoomsPerUser": 3,
   "maxPlayersPerRoom": 16,
